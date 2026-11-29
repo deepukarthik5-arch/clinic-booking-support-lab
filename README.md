@@ -33,5 +33,4 @@ The setup creates tables and will fail if they already exist; it does not delete
 
 SELECT, WHERE, IS NULL, INNER JOIN, LEFT JOIN, GROUP BY, HAVING, COUNT, date subtraction, sorting, result validation, CSV export and transaction safety.
 
-Built through guided exercises with AI-assisted explanations and packaging. Independent recall and further practice are ongoing.
-
+Built through guided exercises. Independent SQL practice and further development are ongoing.
